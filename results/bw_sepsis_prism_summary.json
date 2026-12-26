@@ -1,0 +1,865 @@
+{
+  "benchmark": "Official PhysioNet / CinC Challenge 2019 Early Prediction of Sepsis (Hospital A + Hospital B)",
+  "n_patients": 40336,
+  "n_rows": 1552210,
+  "n_features_total": 179,
+  "n_features_missingness_tsm": 30,
+  "op16_future_corruption_max_diff": 0.0,
+  "op16_5seed_shuffled_null": {
+    "mean_auroc": 0.49591,
+    "std_auroc": 0.0196,
+    "seeds": [
+      0.48771,
+      0.49811,
+      0.46912,
+      0.52953,
+      0.49506
+    ],
+    "pass": true
+  },
+  "cv_5fold_models": {
+    "Rule_qSOFA_SIRS": {
+      "u_norm": 0.09839,
+      "auroc": 0.66803,
+      "auprc": 0.03598,
+      "accuracy": 0.82779,
+      "f1": 0.06894,
+      "hourly_far": 0.16354,
+      "patient_timely_sens": 0.72681,
+      "patient_nonsep_far": 0.57574,
+      "median_lead_hours": 8.0,
+      "mean_lead_hours": 7.11,
+      "fold_u_norm": [
+        0.09808,
+        0.08379,
+        0.09979,
+        0.11537,
+        0.09484
+      ]
+    },
+    "LogReg_L2": {
+      "u_norm": 0.35079,
+      "auroc": 0.80349,
+      "auprc": 0.09453,
+      "accuracy": 0.84554,
+      "f1": 0.11918,
+      "hourly_far": 0.14962,
+      "patient_timely_sens": 0.81241,
+      "patient_nonsep_far": 0.37841,
+      "median_lead_hours": 11.0,
+      "mean_lead_hours": 8.26,
+      "fold_u_norm": [
+        0.3591,
+        0.34942,
+        0.34064,
+        0.36602,
+        0.33872
+      ]
+    },
+    "LightGBM_Sepsis": {
+      "u_norm": 0.42217,
+      "auroc": 0.84534,
+      "auprc": 0.12208,
+      "accuracy": 0.84846,
+      "f1": 0.13345,
+      "hourly_far": 0.14788,
+      "patient_timely_sens": 0.83561,
+      "patient_nonsep_far": 0.32975,
+      "median_lead_hours": 12.0,
+      "mean_lead_hours": 8.7,
+      "fold_u_norm": [
+        0.42034,
+        0.43771,
+        0.4135,
+        0.42787,
+        0.41145
+      ]
+    },
+    "CatBoost_Sepsis": {
+      "u_norm": 0.41434,
+      "auroc": 0.83752,
+      "auprc": 0.11756,
+      "accuracy": 0.84581,
+      "f1": 0.13066,
+      "hourly_far": 0.1505,
+      "patient_timely_sens": 0.82572,
+      "patient_nonsep_far": 0.32157,
+      "median_lead_hours": 12.0,
+      "mean_lead_hours": 8.7,
+      "fold_u_norm": [
+        0.4035,
+        0.42571,
+        0.41896,
+        0.41483,
+        0.40876
+      ]
+    },
+    "XGBoost_Sepsis": {
+      "u_norm": 0.42364,
+      "auroc": 0.84635,
+      "auprc": 0.12674,
+      "accuracy": 0.84423,
+      "f1": 0.13168,
+      "hourly_far": 0.15234,
+      "patient_timely_sens": 0.84277,
+      "patient_nonsep_far": 0.33299,
+      "median_lead_hours": 12.0,
+      "mean_lead_hours": 8.66,
+      "fold_u_norm": [
+        0.4196,
+        0.44176,
+        0.42104,
+        0.43406,
+        0.40177
+      ]
+    },
+    "Causal_TCN_GRU": {
+      "u_norm": 0.35735,
+      "auroc": 0.80262,
+      "auprc": 0.07598,
+      "accuracy": 0.82803,
+      "f1": 0.11379,
+      "hourly_far": 0.16805,
+      "patient_timely_sens": 0.80014,
+      "patient_nonsep_far": 0.33996,
+      "median_lead_hours": 12.0,
+      "mean_lead_hours": 8.37,
+      "fold_u_norm": [
+        0.34352,
+        0.37398,
+        0.37179,
+        0.33428,
+        0.36327
+      ]
+    },
+    "Abl_NoMissingnessTime": {
+      "u_norm": 0.40764,
+      "auroc": 0.8386,
+      "auprc": 0.11967,
+      "accuracy": 0.8517,
+      "f1": 0.13183,
+      "hourly_far": 0.14416,
+      "patient_timely_sens": 0.77387,
+      "patient_nonsep_far": 0.26037,
+      "median_lead_hours": 12.0,
+      "mean_lead_hours": 8.77,
+      "fold_u_norm": [
+        0.39079,
+        0.42845,
+        0.41197,
+        0.4233,
+        0.38372
+      ]
+    },
+    "Abl_NoUtilityTuning": {
+      "u_norm": 0.24535,
+      "auroc": 0.8479,
+      "auprc": 0.12768,
+      "accuracy": 0.96014,
+      "f1": 0.20327,
+      "hourly_far": 0.02745,
+      "patient_timely_sens": 0.43929,
+      "patient_nonsep_far": 0.03754,
+      "median_lead_hours": 9.0,
+      "mean_lead_hours": 7.03,
+      "fold_u_norm": [
+        0.21443,
+        0.26209,
+        0.19914,
+        0.26783,
+        0.28354
+      ]
+    },
+    "BW_SEPSIS_PRISM": {
+      "u_norm": 0.42762,
+      "auroc": 0.8479,
+      "auprc": 0.12768,
+      "accuracy": 0.83905,
+      "f1": 0.1299,
+      "hourly_far": 0.15782,
+      "patient_timely_sens": 0.82503,
+      "patient_nonsep_far": 0.29018,
+      "median_lead_hours": 12.0,
+      "mean_lead_hours": 8.68,
+      "fold_u_norm": [
+        0.413,
+        0.44967,
+        0.42541,
+        0.43479,
+        0.41534
+      ]
+    }
+  },
+  "cv_5fold_paired_bootstrap_vs_prism": {
+    "Rule_qSOFA_SIRS": {
+      "delta_u_norm": 0.32924,
+      "ci95_lo": 0.31363,
+      "ci95_hi": 0.34447,
+      "p_bootstrap_two_sided": 0.001
+    },
+    "LogReg_L2": {
+      "delta_u_norm": 0.07683,
+      "ci95_lo": 0.06646,
+      "ci95_hi": 0.08686,
+      "p_bootstrap_two_sided": 0.001
+    },
+    "LightGBM_Sepsis": {
+      "delta_u_norm": 0.00546,
+      "ci95_lo": 0.00026,
+      "ci95_hi": 0.01078,
+      "p_bootstrap_two_sided": 0.038
+    },
+    "CatBoost_Sepsis": {
+      "delta_u_norm": 0.01328,
+      "ci95_lo": 0.00673,
+      "ci95_hi": 0.02021,
+      "p_bootstrap_two_sided": 0.001
+    },
+    "XGBoost_Sepsis": {
+      "delta_u_norm": 0.00398,
+      "ci95_lo": -0.0013,
+      "ci95_hi": 0.00911,
+      "p_bootstrap_two_sided": 0.124
+    },
+    "Causal_TCN_GRU": {
+      "delta_u_norm": 0.07027,
+      "ci95_lo": 0.06007,
+      "ci95_hi": 0.08096,
+      "p_bootstrap_two_sided": 0.001
+    },
+    "Abl_NoMissingnessTime": {
+      "delta_u_norm": 0.01999,
+      "ci95_lo": 0.01337,
+      "ci95_hi": 0.02698,
+      "p_bootstrap_two_sided": 0.001
+    },
+    "Abl_NoUtilityTuning": {
+      "delta_u_norm": 0.18228,
+      "ci95_lo": 0.16705,
+      "ci95_hi": 0.19817,
+      "p_bootstrap_two_sided": 0.001
+    }
+  },
+  "cv_5fold_conformal_risk_control": {
+    "alpha_10": {
+      "target_far_max": 0.1,
+      "empirical_nonsep_far_mean": 0.098,
+      "septic_sensitivity_at_far_mean": 0.6177,
+      "target_sens_min": 0.9,
+      "empirical_septic_sens_mean": 0.9052,
+      "auto_clear_patient_rate_mean": 0.5516,
+      "sepsis_miss_rate_in_cleared_mean": 0.01239
+    },
+    "alpha_05": {
+      "target_far_max": 0.05,
+      "empirical_nonsep_far_mean": 0.0491,
+      "septic_sensitivity_at_far_mean": 0.5095,
+      "target_sens_min": 0.95,
+      "empirical_septic_sens_mean": 0.9512,
+      "auto_clear_patient_rate_mean": 0.4109,
+      "sepsis_miss_rate_in_cleared_mean": 0.00856
+    }
+  },
+  "cv_5fold_fold_details": [
+    {
+      "w_prob": [
+        0.3824,
+        0.268,
+        0.3453,
+        0.0043
+      ],
+      "decoder": {
+        "u_norm": 0.43468849423573397,
+        "thr_on": 0.009149287956953035,
+        "ema_alpha": 0.45,
+        "sustain_k": 1,
+        "latch_hours": 0
+      },
+      "conformal": {
+        "alpha_10": {
+          "target_far_max": 0.1,
+          "tau_far_control": 0.06664,
+          "empirical_nonsep_far": 0.0952,
+          "septic_sensitivity_at_far": 0.5945,
+          "target_sens_min": 0.9,
+          "tau_safe_clear": 0.02075,
+          "empirical_septic_sens": 0.8944,
+          "auto_clear_patient_rate": 0.556,
+          "sepsis_miss_rate_in_cleared": 0.01382
+        },
+        "alpha_05": {
+          "target_far_max": 0.05,
+          "tau_far_control": 0.09751,
+          "empirical_nonsep_far": 0.0449,
+          "septic_sensitivity_at_far": 0.4855,
+          "target_sens_min": 0.95,
+          "tau_safe_clear": 0.01661,
+          "empirical_septic_sens": 0.9506,
+          "auto_clear_patient_rate": 0.4302,
+          "sepsis_miss_rate_in_cleared": 0.00835
+        }
+      }
+    },
+    {
+      "w_prob": [
+        0.3833,
+        0.2287,
+        0.388,
+        0.0
+      ],
+      "decoder": {
+        "u_norm": 0.431980209648535,
+        "thr_on": 0.01601911795928198,
+        "ema_alpha": 0.65,
+        "sustain_k": 1,
+        "latch_hours": 0
+      },
+      "conformal": {
+        "alpha_10": {
+          "target_far_max": 0.1,
+          "tau_far_control": 0.06371,
+          "empirical_nonsep_far": 0.0924,
+          "septic_sensitivity_at_far": 0.6109,
+          "target_sens_min": 0.9,
+          "tau_safe_clear": 0.01992,
+          "empirical_septic_sens": 0.9096,
+          "auto_clear_patient_rate": 0.5594,
+          "sepsis_miss_rate_in_cleared": 0.01174
+        },
+        "alpha_05": {
+          "target_far_max": 0.05,
+          "tau_far_control": 0.09313,
+          "empirical_nonsep_far": 0.0448,
+          "septic_sensitivity_at_far": 0.5017,
+          "target_sens_min": 0.95,
+          "tau_safe_clear": 0.01563,
+          "empirical_septic_sens": 0.9522,
+          "auto_clear_patient_rate": 0.4301,
+          "sepsis_miss_rate_in_cleared": 0.00807
+        }
+      }
+    },
+    {
+      "w_prob": [
+        0.3829,
+        0.2482,
+        0.3653,
+        0.0035
+      ],
+      "decoder": {
+        "u_norm": 0.41860793677657987,
+        "thr_on": 0.02074277044725419,
+        "ema_alpha": 0.65,
+        "sustain_k": 1,
+        "latch_hours": 0
+      },
+      "conformal": {
+        "alpha_10": {
+          "target_far_max": 0.1,
+          "tau_far_control": 0.06451,
+          "empirical_nonsep_far": 0.1027,
+          "septic_sensitivity_at_far": 0.6331,
+          "target_sens_min": 0.9,
+          "tau_safe_clear": 0.02005,
+          "empirical_septic_sens": 0.9181,
+          "auto_clear_patient_rate": 0.5179,
+          "sepsis_miss_rate_in_cleared": 0.01149
+        },
+        "alpha_05": {
+          "target_far_max": 0.05,
+          "tau_far_control": 0.09033,
+          "empirical_nonsep_far": 0.0533,
+          "septic_sensitivity_at_far": 0.5085,
+          "target_sens_min": 0.95,
+          "tau_safe_clear": 0.01542,
+          "empirical_septic_sens": 0.9437,
+          "auto_clear_patient_rate": 0.4054,
+          "sepsis_miss_rate_in_cleared": 0.01009
+        }
+      }
+    },
+    {
+      "w_prob": [
+        0.3546,
+        0.1695,
+        0.476,
+        0.0
+      ],
+      "decoder": {
+        "u_norm": 0.43491627962015655,
+        "thr_on": 0.014979074064961498,
+        "ema_alpha": 0.65,
+        "sustain_k": 1,
+        "latch_hours": 0
+      },
+      "conformal": {
+        "alpha_10": {
+          "target_far_max": 0.1,
+          "tau_far_control": 0.0627,
+          "empirical_nonsep_far": 0.0996,
+          "septic_sensitivity_at_far": 0.6365,
+          "target_sens_min": 0.9,
+          "tau_safe_clear": 0.01811,
+          "empirical_septic_sens": 0.93,
+          "auto_clear_patient_rate": 0.5091,
+          "sepsis_miss_rate_in_cleared": 0.00998
+        },
+        "alpha_05": {
+          "target_far_max": 0.05,
+          "tau_far_control": 0.09037,
+          "empirical_nonsep_far": 0.0536,
+          "septic_sensitivity_at_far": 0.5358,
+          "target_sens_min": 0.95,
+          "tau_safe_clear": 0.01301,
+          "empirical_septic_sens": 0.9693,
+          "auto_clear_patient_rate": 0.3525,
+          "sepsis_miss_rate_in_cleared": 0.00633
+        }
+      }
+    },
+    {
+      "w_prob": [
+        0.3554,
+        0.2905,
+        0.3541,
+        0.0
+      ],
+      "decoder": {
+        "u_norm": 0.4624789355684879,
+        "thr_on": 0.01781786470947894,
+        "ema_alpha": 1.0,
+        "sustain_k": 1,
+        "latch_hours": 0
+      },
+      "conformal": {
+        "alpha_10": {
+          "target_far_max": 0.1,
+          "tau_far_control": 0.06234,
+          "empirical_nonsep_far": 0.1003,
+          "septic_sensitivity_at_far": 0.6133,
+          "target_sens_min": 0.9,
+          "tau_safe_clear": 0.02333,
+          "empirical_septic_sens": 0.8739,
+          "auto_clear_patient_rate": 0.6155,
+          "sepsis_miss_rate_in_cleared": 0.0149
+        },
+        "alpha_05": {
+          "target_far_max": 0.05,
+          "tau_far_control": 0.091,
+          "empirical_nonsep_far": 0.0491,
+          "septic_sensitivity_at_far": 0.5162,
+          "target_sens_min": 0.95,
+          "tau_safe_clear": 0.01478,
+          "empirical_septic_sens": 0.9404,
+          "auto_clear_patient_rate": 0.4363,
+          "sepsis_miss_rate_in_cleared": 0.00994
+        }
+      }
+    }
+  ],
+  "cross_hospital_external_val": {
+    "TrainA_to_TestB": {
+      "models": {
+        "Rule_qSOFA_SIRS": {
+          "u_norm": 0.10042,
+          "auroc": 0.69162,
+          "auprc": 0.03995,
+          "accuracy": 0.87681,
+          "f1": 0.07085,
+          "hourly_far": 0.11538,
+          "patient_timely_sens": 0.65937,
+          "patient_nonsep_far": 0.45885,
+          "median_lead_hours": 8.0,
+          "mean_lead_hours": 6.92
+        },
+        "LogReg_L2": {
+          "u_norm": 0.27766,
+          "auroc": 0.77348,
+          "auprc": 0.08129,
+          "accuracy": 0.907,
+          "f1": 0.11968,
+          "hourly_far": 0.0864,
+          "patient_timely_sens": 0.67163,
+          "patient_nonsep_far": 0.24955,
+          "median_lead_hours": 9.0,
+          "mean_lead_hours": 7.54
+        },
+        "LightGBM_Sepsis": {
+          "u_norm": 0.29911,
+          "auroc": 0.80035,
+          "auprc": 0.08304,
+          "accuracy": 0.90885,
+          "f1": 0.12506,
+          "hourly_far": 0.08472,
+          "patient_timely_sens": 0.61909,
+          "patient_nonsep_far": 0.19976,
+          "median_lead_hours": 12.0,
+          "mean_lead_hours": 8.17
+        },
+        "CatBoost_Sepsis": {
+          "u_norm": 0.32143,
+          "auroc": 0.80563,
+          "auprc": 0.08192,
+          "accuracy": 0.88279,
+          "f1": 0.11525,
+          "hourly_far": 0.11229,
+          "patient_timely_sens": 0.72504,
+          "patient_nonsep_far": 0.30024,
+          "median_lead_hours": 12.0,
+          "mean_lead_hours": 8.19
+        },
+        "XGBoost_Sepsis": {
+          "u_norm": 0.30323,
+          "auroc": 0.80315,
+          "auprc": 0.08941,
+          "accuracy": 0.90268,
+          "f1": 0.12173,
+          "hourly_far": 0.09121,
+          "patient_timely_sens": 0.64623,
+          "patient_nonsep_far": 0.22532,
+          "median_lead_hours": 12.0,
+          "mean_lead_hours": 8.12
+        },
+        "Causal_TCN_GRU": {
+          "u_norm": 0.27163,
+          "auroc": 0.77392,
+          "auprc": 0.06015,
+          "accuracy": 0.88798,
+          "f1": 0.10692,
+          "hourly_far": 0.10608,
+          "patient_timely_sens": 0.62172,
+          "patient_nonsep_far": 0.18788,
+          "median_lead_hours": 12.0,
+          "mean_lead_hours": 7.99
+        },
+        "Abl_NoMissingnessTime": {
+          "u_norm": 0.31574,
+          "auroc": 0.80866,
+          "auprc": 0.08539,
+          "accuracy": 0.8864,
+          "f1": 0.115,
+          "hourly_far": 0.10837,
+          "patient_timely_sens": 0.669,
+          "patient_nonsep_far": 0.24144,
+          "median_lead_hours": 12.0,
+          "mean_lead_hours": 8.42
+        },
+        "Abl_NoUtilityTuning": {
+          "u_norm": 0.16242,
+          "auroc": 0.80685,
+          "auprc": 0.08945,
+          "accuracy": 0.9704,
+          "f1": 0.15615,
+          "hourly_far": 0.01846,
+          "patient_timely_sens": 0.27933,
+          "patient_nonsep_far": 0.00907,
+          "median_lead_hours": 11.0,
+          "mean_lead_hours": 7.79
+        },
+        "BW_SEPSIS_PRISM": {
+          "u_norm": 0.32685,
+          "auroc": 0.80685,
+          "auprc": 0.08945,
+          "accuracy": 0.89021,
+          "f1": 0.11939,
+          "hourly_far": 0.10456,
+          "patient_timely_sens": 0.65849,
+          "patient_nonsep_far": 0.2031,
+          "median_lead_hours": 12.0,
+          "mean_lead_hours": 8.34
+        }
+      },
+      "paired_bootstrap_vs_prism": {
+        "Rule_qSOFA_SIRS": {
+          "delta_u_norm": 0.22643,
+          "ci95_lo": 0.20205,
+          "ci95_hi": 0.25207,
+          "p_bootstrap_two_sided": 0.001
+        },
+        "LogReg_L2": {
+          "delta_u_norm": 0.04919,
+          "ci95_lo": 0.03278,
+          "ci95_hi": 0.06567,
+          "p_bootstrap_two_sided": 0.001
+        },
+        "LightGBM_Sepsis": {
+          "delta_u_norm": 0.02774,
+          "ci95_lo": 0.01476,
+          "ci95_hi": 0.04215,
+          "p_bootstrap_two_sided": 0.001
+        },
+        "CatBoost_Sepsis": {
+          "delta_u_norm": 0.00542,
+          "ci95_lo": -0.00507,
+          "ci95_hi": 0.01715,
+          "p_bootstrap_two_sided": 0.338
+        },
+        "XGBoost_Sepsis": {
+          "delta_u_norm": 0.02363,
+          "ci95_lo": 0.01135,
+          "ci95_hi": 0.03601,
+          "p_bootstrap_two_sided": 0.001
+        },
+        "Causal_TCN_GRU": {
+          "delta_u_norm": 0.05522,
+          "ci95_lo": 0.04151,
+          "ci95_hi": 0.06922,
+          "p_bootstrap_two_sided": 0.001
+        },
+        "Abl_NoMissingnessTime": {
+          "delta_u_norm": 0.01111,
+          "ci95_lo": -0.00023,
+          "ci95_hi": 0.02229,
+          "p_bootstrap_two_sided": 0.052
+        },
+        "Abl_NoUtilityTuning": {
+          "delta_u_norm": 0.16443,
+          "ci95_lo": 0.13921,
+          "ci95_hi": 0.18659,
+          "p_bootstrap_two_sided": 0.001
+        }
+      },
+      "info": {
+        "w_prob": [
+          0.4118,
+          0.1504,
+          0.4378,
+          0.0
+        ],
+        "decoder": {
+          "u_norm": 0.44145534106019746,
+          "thr_on": 0.00950595526024699,
+          "ema_alpha": 1.0,
+          "sustain_k": 1,
+          "latch_hours": 0
+        },
+        "conformal": {
+          "alpha_10": {
+            "target_far_max": 0.1,
+            "tau_far_control": 0.06528,
+            "empirical_nonsep_far": 0.0329,
+            "septic_sensitivity_at_far": 0.4098,
+            "target_sens_min": 0.9,
+            "tau_safe_clear": 0.02235,
+            "empirical_septic_sens": 0.7338,
+            "auto_clear_patient_rate": 0.6838,
+            "sepsis_miss_rate_in_cleared": 0.02223
+          },
+          "alpha_05": {
+            "target_far_max": 0.05,
+            "tau_far_control": 0.08602,
+            "empirical_nonsep_far": 0.0188,
+            "septic_sensitivity_at_far": 0.359,
+            "target_sens_min": 0.95,
+            "tau_safe_clear": 0.01631,
+            "empirical_septic_sens": 0.8433,
+            "auto_clear_patient_rate": 0.5193,
+            "sepsis_miss_rate_in_cleared": 0.01723
+          }
+        }
+      }
+    },
+    "TrainB_to_TestA": {
+      "models": {
+        "Rule_qSOFA_SIRS": {
+          "u_norm": 0.10116,
+          "auroc": 0.63632,
+          "auprc": 0.03521,
+          "accuracy": 0.80503,
+          "f1": 0.07009,
+          "hourly_far": 0.18464,
+          "patient_timely_sens": 0.74302,
+          "patient_nonsep_far": 0.66181,
+          "median_lead_hours": 8.0,
+          "mean_lead_hours": 7.01
+        },
+        "LogReg_L2": {
+          "u_norm": 0.24486,
+          "auroc": 0.73141,
+          "auprc": 0.07437,
+          "accuracy": 0.65961,
+          "f1": 0.07971,
+          "hourly_far": 0.34084,
+          "patient_timely_sens": 0.86648,
+          "patient_nonsep_far": 0.63647,
+          "median_lead_hours": 12.0,
+          "mean_lead_hours": 9.13
+        },
+        "LightGBM_Sepsis": {
+          "u_norm": 0.29878,
+          "auroc": 0.7698,
+          "auprc": 0.08831,
+          "accuracy": 0.64428,
+          "f1": 0.08469,
+          "hourly_far": 0.35826,
+          "patient_timely_sens": 0.92849,
+          "patient_nonsep_far": 0.74032,
+          "median_lead_hours": 12.0,
+          "mean_lead_hours": 9.68
+        },
+        "CatBoost_Sepsis": {
+          "u_norm": 0.33233,
+          "auroc": 0.76613,
+          "auprc": 0.08867,
+          "accuracy": 0.75498,
+          "f1": 0.10168,
+          "hourly_far": 0.24246,
+          "patient_timely_sens": 0.83743,
+          "patient_nonsep_far": 0.60984,
+          "median_lead_hours": 12.0,
+          "mean_lead_hours": 9.17
+        },
+        "XGBoost_Sepsis": {
+          "u_norm": 0.319,
+          "auroc": 0.76714,
+          "auprc": 0.08546,
+          "accuracy": 0.71347,
+          "f1": 0.0938,
+          "hourly_far": 0.28588,
+          "patient_timely_sens": 0.89497,
+          "patient_nonsep_far": 0.68338,
+          "median_lead_hours": 12.0,
+          "mean_lead_hours": 9.26
+        },
+        "Causal_TCN_GRU": {
+          "u_norm": 0.24444,
+          "auroc": 0.71532,
+          "auprc": 0.04803,
+          "accuracy": 0.77159,
+          "f1": 0.09114,
+          "hourly_far": 0.22301,
+          "patient_timely_sens": 0.79441,
+          "patient_nonsep_far": 0.5867,
+          "median_lead_hours": 11.0,
+          "mean_lead_hours": 7.82
+        },
+        "Abl_NoMissingnessTime": {
+          "u_norm": 0.31921,
+          "auroc": 0.76731,
+          "auprc": 0.0884,
+          "accuracy": 0.74258,
+          "f1": 0.09794,
+          "hourly_far": 0.25524,
+          "patient_timely_sens": 0.83799,
+          "patient_nonsep_far": 0.60757,
+          "median_lead_hours": 12.0,
+          "mean_lead_hours": 9.33
+        },
+        "Abl_NoUtilityTuning": {
+          "u_norm": 0.20345,
+          "auroc": 0.77551,
+          "auprc": 0.09316,
+          "accuracy": 0.94277,
+          "f1": 0.16127,
+          "hourly_far": 0.04196,
+          "patient_timely_sens": 0.4514,
+          "patient_nonsep_far": 0.11906,
+          "median_lead_hours": 8.0,
+          "mean_lead_hours": 6.95
+        },
+        "BW_SEPSIS_PRISM": {
+          "u_norm": 0.3311,
+          "auroc": 0.77551,
+          "auprc": 0.09316,
+          "accuracy": 0.71345,
+          "f1": 0.09505,
+          "hourly_far": 0.28612,
+          "patient_timely_sens": 0.85028,
+          "patient_nonsep_far": 0.51531,
+          "median_lead_hours": 12.0,
+          "mean_lead_hours": 9.19
+        }
+      },
+      "paired_bootstrap_vs_prism": {
+        "Rule_qSOFA_SIRS": {
+          "delta_u_norm": 0.22994,
+          "ci95_lo": 0.21202,
+          "ci95_hi": 0.2475,
+          "p_bootstrap_two_sided": 0.001
+        },
+        "LogReg_L2": {
+          "delta_u_norm": 0.08624,
+          "ci95_lo": 0.07153,
+          "ci95_hi": 0.10233,
+          "p_bootstrap_two_sided": 0.001
+        },
+        "LightGBM_Sepsis": {
+          "delta_u_norm": 0.03232,
+          "ci95_lo": 0.02236,
+          "ci95_hi": 0.04237,
+          "p_bootstrap_two_sided": 0.001
+        },
+        "CatBoost_Sepsis": {
+          "delta_u_norm": -0.00123,
+          "ci95_lo": -0.01089,
+          "ci95_hi": 0.00938,
+          "p_bootstrap_two_sided": 0.8
+        },
+        "XGBoost_Sepsis": {
+          "delta_u_norm": 0.0121,
+          "ci95_lo": 0.0035,
+          "ci95_hi": 0.02147,
+          "p_bootstrap_two_sided": 0.002
+        },
+        "Causal_TCN_GRU": {
+          "delta_u_norm": 0.08666,
+          "ci95_lo": 0.06983,
+          "ci95_hi": 0.10295,
+          "p_bootstrap_two_sided": 0.001
+        },
+        "Abl_NoMissingnessTime": {
+          "delta_u_norm": 0.01189,
+          "ci95_lo": 0.00077,
+          "ci95_hi": 0.02364,
+          "p_bootstrap_two_sided": 0.04
+        },
+        "Abl_NoUtilityTuning": {
+          "delta_u_norm": 0.12765,
+          "ci95_lo": 0.10574,
+          "ci95_hi": 0.14778,
+          "p_bootstrap_two_sided": 0.001
+        }
+      },
+      "info": {
+        "w_prob": [
+          0.3945,
+          0.2572,
+          0.3367,
+          0.0115
+        ],
+        "decoder": {
+          "u_norm": 0.3984947583972596,
+          "thr_on": 0.04544217031192773,
+          "ema_alpha": 1.0,
+          "sustain_k": 1,
+          "latch_hours": 3
+        },
+        "conformal": {
+          "alpha_10": {
+            "target_far_max": 0.1,
+            "tau_far_control": 0.06165,
+            "empirical_nonsep_far": 0.3194,
+            "septic_sensitivity_at_far": 0.7402,
+            "target_sens_min": 0.9,
+            "tau_safe_clear": 0.01718,
+            "empirical_septic_sens": 0.9659,
+            "auto_clear_patient_rate": 0.1656,
+            "sepsis_miss_rate_in_cleared": 0.01812
+          },
+          "alpha_05": {
+            "target_far_max": 0.05,
+            "tau_far_control": 0.1065,
+            "empirical_nonsep_far": 0.1481,
+            "septic_sensitivity_at_far": 0.5642,
+            "target_sens_min": 0.95,
+            "tau_safe_clear": 0.01087,
+            "empirical_septic_sens": 0.9922,
+            "auto_clear_patient_rate": 0.0808,
+            "sepsis_miss_rate_in_cleared": 0.00852
+          }
+        }
+      }
+    }
+  },
+  "elapsed_sec": 4875.2
+}

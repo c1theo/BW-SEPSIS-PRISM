@@ -1,0 +1,148 @@
+{
+  "benchmark": "Official PhysioNet / Computing in Cardiology Challenge 2019 (Early Prediction of Sepsis)",
+  "official_source": "https://physionet.org/content/challenge-2019/1.0.0/",
+  "official_evaluator_url": "https://raw.githubusercontent.com/physionetchallenges/evaluation-2019/master/evaluate_sepsis_score.py",
+  "official_evaluator_sha256": "26b8b26267ed32e8b7a7a27e45201cfc8c6640e717ba4cdc1f452b32f12b99e5",
+  "archive_filename": "training-sepsis-dataset.zip",
+  "archive_bytes": 46637008,
+  "archive_sha256": "14773a2740bced3935f962581c46aaa26af671e2fe82b991bf49a47efe6ffd7c",
+  "canonical_npz_filename": "sepsis2019_raw.npz",
+  "canonical_npz_bytes": 26712655,
+  "canonical_npz_sha256": "8caa36c4e6595bee49a53a5ebcd808716c5d7f02f67375615358aaeacbe0af64",
+  "n_patients": 40336,
+  "n_rows": 1552210,
+  "hospital_A": {
+    "n_patients": 20336,
+    "sepsis_patients": 1790,
+    "sepsis_rate": 0.08802
+  },
+  "hospital_B": {
+    "n_patients": 20000,
+    "sepsis_patients": 1142,
+    "sepsis_rate": 0.0571
+  },
+  "total_sepsis_patients": 2932,
+  "total_sepsis_hours": 27916,
+  "live_physionet_20pt_bit_exact_spot_checks": [
+    {
+      "file": "training_setA/p000001.psv",
+      "sha256": "63f11ce1bf106141297aa1df4afc25ad30dfb0332ba8ae25dc72669f92fbc680",
+      "bytes": 9062,
+      "match_physionet_live": true
+    },
+    {
+      "file": "training_setA/p002260.psv",
+      "sha256": "e9cf1cc7f5f372762288814178653d62cd8e4626c18dcf2efe95c594c3f1b658",
+      "bytes": 6559,
+      "match_physionet_live": true
+    },
+    {
+      "file": "training_setA/p004519.psv",
+      "sha256": "c4b61b0cb6649373945f052785b6962b46961308077cc8c5207a4f4e9cdf0819",
+      "bytes": 2526,
+      "match_physionet_live": true
+    },
+    {
+      "file": "training_setA/p006779.psv",
+      "sha256": "c5c2a18da8531685adc1640c3a7ab389f356a347b7394b75cf4417f6ddf4a761",
+      "bytes": 6226,
+      "match_physionet_live": true
+    },
+    {
+      "file": "training_setA/p009038.psv",
+      "sha256": "39364650e35ee36f2ebc5105ddb673aa24832139013a03250a7c11c9a5135b76",
+      "bytes": 14393,
+      "match_physionet_live": true
+    },
+    {
+      "file": "training_setA/p011298.psv",
+      "sha256": "ef104d688aa34673f7524d4a25d8c0fcf4a821483ae17eee044e33d4960fc37f",
+      "bytes": 9421,
+      "match_physionet_live": true
+    },
+    {
+      "file": "training_setA/p013557.psv",
+      "sha256": "fa1063b0909c5e83dcbae56041f59746869aae654cab27758335ca8bf50aa17b",
+      "bytes": 4025,
+      "match_physionet_live": true
+    },
+    {
+      "file": "training_setA/p015817.psv",
+      "sha256": "5e24d4dffb7b97a0ab666f66f2e08b0f06f6f3afbcd3f8a1b4051767aeb73aa4",
+      "bytes": 8295,
+      "match_physionet_live": true
+    },
+    {
+      "file": "training_setA/p018076.psv",
+      "sha256": "db4827bcce5b25db596751c1bc8641abc47743b5e50ace0e031767ecf5b0e220",
+      "bytes": 7393,
+      "match_physionet_live": true
+    },
+    {
+      "file": "training_setA/p020643.psv",
+      "sha256": "10a3bb12571e835efb641a212cc9bc38d311728bbbe725efef383b359a33b2d9",
+      "bytes": 5565,
+      "match_physionet_live": true
+    },
+    {
+      "file": "training_setB/p100001.psv",
+      "sha256": "c20f65e568a63e7a5f96b22552416ce1df6be3a9e72202233c5e6b30cbefa167",
+      "bytes": 3994,
+      "match_physionet_live": true
+    },
+    {
+      "file": "training_setB/p102223.psv",
+      "sha256": "510865465575acb6ebde0a2a5cd1ebf83eb4feecdfcb8b8d551c616e45337a54",
+      "bytes": 4876,
+      "match_physionet_live": true
+    },
+    {
+      "file": "training_setB/p104445.psv",
+      "sha256": "2ebe75b30e0636be34d69caaa6d77f821f3cf3f7874f1ffc3bfb9419e45efc75",
+      "bytes": 18007,
+      "match_physionet_live": true
+    },
+    {
+      "file": "training_setB/p106667.psv",
+      "sha256": "25e992468dad29acf82857c92767bafdded7e6a02a0cfff06fc76e08f3707a4a",
+      "bytes": 6031,
+      "match_physionet_live": true
+    },
+    {
+      "file": "training_setB/p108889.psv",
+      "sha256": "eeebd71175d4a0fcbdb3c6b9931ea3e3a863bb346e703d5731119a22edcf2391",
+      "bytes": 2968,
+      "match_physionet_live": true
+    },
+    {
+      "file": "training_setB/p111111.psv",
+      "sha256": "91e845d873250bc0cf8c7c81369b78687d37a88bad451644a85f58dc27cc8634",
+      "bytes": 7433,
+      "match_physionet_live": true
+    },
+    {
+      "file": "training_setB/p113333.psv",
+      "sha256": "95d5c5affd5bfd9f4f2cccf7d6d7e2bfa88bd4cc02fce4edef3d873dff5feb37",
+      "bytes": 3082,
+      "match_physionet_live": true
+    },
+    {
+      "file": "training_setB/p115555.psv",
+      "sha256": "81848ea27bd43060cef827315662e5b299c2a9027cefc2efd51e73147e312c24",
+      "bytes": 6266,
+      "match_physionet_live": true
+    },
+    {
+      "file": "training_setB/p117777.psv",
+      "sha256": "3645abaac3f64b338675792e32a46d37a925bcad373e531e3e535f0e6ad9f5c5",
+      "bytes": 6408,
+      "match_physionet_live": true
+    },
+    {
+      "file": "training_setB/p120000.psv",
+      "sha256": "26242f8ad46e1bc0d4708cc12b4b452396c186fb77fe81b66dc917fcc221efe6",
+      "bytes": 5613,
+      "match_physionet_live": true
+    }
+  ]
+}
